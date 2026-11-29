@@ -30,7 +30,7 @@ device page, and in the mobile app, right next to everything else you have to ke
 
 > Screenshots are produced by the browser e2e tier driving the real stack
 > (`SHOT_DIR=docs/images CAPTURE=1 bash ci/e2e-up.sh`), so they always reflect current
-> behaviour.
+> behavior.
 
 ## Why
 
@@ -118,7 +118,7 @@ so the glue reads each printer's model from the Bambu Lab integration and turns 
 items that actually apply. An A1 has no enclosure and no X-axis carbon rods, so it gets
 neither the air filter nor the carbon-rod task, while an X1C in the same house gets both.
 When you turn maintenance on, the options walk you through your printers one at a time:
-confirm (or correct) the model, then tick the items.
+confirm (or correct) the model, then select the items.
 
 Off by default does not always mean "your printer lacks the part". The A1 series has a
 camera; what it lacks is a published cleaning cadence, since the six-month figure comes
@@ -126,9 +126,9 @@ from the P2S page and the A1 page has no periodic camera step. So the item ships
 there rather than shipping a number we invented, and an A1 owner can switch it on.
 
 Detection only decides the **defaults**. Every item is listed for every printer, so a
-model we do not recognise — including whatever Bambu ships next — is still fully
-configurable: pick **Other / not listed** and tick what your machine has. An
-unrecognised printer starts with the items every Bambu Lab printer shares (linear rods,
+model we do not recognize — including whatever Bambu ships next — is still fully
+configurable: pick **Other / not listed** and select what your machine has. An
+unrecognized printer starts with the items every Bambu Lab printer shares (linear rods,
 lead screws, camera) and nothing model-specific, because a reminder to service a part
 you do not have is worse than no reminder. Correcting the model re-applies that model's
 defaults, so *"actually it's an A1"* does what you mean.
