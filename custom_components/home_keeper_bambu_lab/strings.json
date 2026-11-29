@@ -37,12 +37,12 @@
           "model": "Maintenance schedule to follow"
         },
         "data_description": {
-          "model": "Pre-filled with what we read from the printer. Other leaves only the items every Bambu Lab printer has switched on, and you tick the rest yourself on the next screen."
+          "model": "Pre-filled with what we read from the printer. Other leaves only the items every Bambu Lab printer has switched on, and you select the rest yourself on the next screen."
         }
       },
       "items": {
         "title": "Printer maintenance",
-        "description": "Bambu Lab's maintenance schedule for {printer_name}, one task per item. Defaults come from the {model} schedule. Every item is listed, whatever the printer, so you can add one we did not tick. Intervals are pre-filled with the manufacturer's figures. Change any of them, or turn an item off. You can also retune an interval later on the task itself.",
+        "description": "Bambu Lab's maintenance schedule for {printer_name}, one task per item. Defaults come from the {model} schedule. Every item is listed, whatever the printer, so you can add one we did not select. Intervals are pre-filled with the manufacturer's figures. Change any of them, or turn an item off. You can also retune an interval later on the task itself.",
         "data": {
           "item_linear_rods_enabled": "Clean and oil the linear rods",
           "item_linear_rods_interval": "Clean and oil the linear rods — every",
