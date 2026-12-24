@@ -1,5 +1,13 @@
 # Developer notes
 
+## Home Keeper in the tests
+
+The integration, Docker and browser tiers use Home Keeper `main`
+(`requirements-test.txt` and `HK_REF` in `ci/fetch-upstreams.sh`). `test.yml` runs them
+on each PR and each Monday, because Home Keeper changes when this repository does not.
+To start them by hand, use **Run workflow**. A Home Keeper that does not import fails the
+tier. Never turn that into a skip.
+
 ## Blocking-call gates
 
 Home Assistant warns when code blocks the event loop ("Detected blocking call").

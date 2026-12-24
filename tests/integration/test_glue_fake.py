@@ -12,7 +12,8 @@ state, exactly as the real integration would.
 
 from __future__ import annotations
 
-import pytest
+# A plain import, never a skip. A Home Keeper that does not import must fail this tier.
+from home_keeper.testing import async_setup_fake_home_keeper
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
@@ -23,17 +24,6 @@ from custom_components.home_keeper_bambu_lab.const import (
     BAMBU_DOMAIN,
     DOMAIN,
 )
-
-try:
-    from home_keeper.testing import async_setup_fake_home_keeper
-except ImportError:  # pragma: no cover - home-keeper not installed in this env
-    async_setup_fake_home_keeper = None
-
-pytestmark = pytest.mark.skipif(
-    async_setup_fake_home_keeper is None,
-    reason="home-keeper (test fake) not installed",
-)
-
 
 # Home Keeper gained the usage-task *time backstop* (``sensor.also_every`` +
 # ``combinator``) in 0.12.0. The glue sends those keys unconditionally: an older
