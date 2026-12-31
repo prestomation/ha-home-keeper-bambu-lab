@@ -30,7 +30,7 @@ version/changelog and builds the zip but does not tag or publish.
 Betas go through the *exact same flow* — the only difference is the version string. Use a
 PEP 440 pre-release suffix: `bN` (beta), `aN` (alpha), or `rcN` (e.g. `0.1.0b1`).
 `release.yml` recognizes the suffix and publishes the GitHub release as a **pre-release**,
-so HACS offers it only to users who enabled "Show beta versions". Cut the final `0.1.0`
+so Marketplace offers it only to users who turn on **Include pre-releases**. Cut the final `0.1.0`
 (with its own `## [0.1.0]` changelog section) when ready.
 
 > This integration requires Home Keeper's `triggered` task type **and** the
@@ -43,8 +43,9 @@ so HACS offers it only to users who enabled "Show beta versions". Cut the final 
 Add the **`preview-release`** label to a PR and `preview-release.yml` builds
 `home_keeper_bambu_lab.zip` from the PR head, stamps a synthetic version (`X.Y.Z.dev<pr>`)
 into the zip's manifest, and publishes an **ephemeral GitHub pre-release** with the zip
-attached. Install it from HACS: open *Home Keeper Bambu Lab* → ⋮ → **Redownload**, enable
-**Show beta versions**, and pick `X.Y.Z.dev<pr>`.
+attached. Install it from Home Assistant Marketplace: open
+*Home Keeper Bambu Lab* → ⋮ → **Include pre-releases**, then ⋮ → **Install another version**,
+and install `X.Y.Z.dev<pr>`.
 
 - **Opt-in only** — nothing happens without the label (and only users with write access can
   label).

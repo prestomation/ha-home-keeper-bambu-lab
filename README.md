@@ -68,8 +68,10 @@ under Home Keeper's **Settings → Companions**. Every cross-integration call is
 ## Install
 
 1. Install **Home Keeper** and the **Bambu Lab** integration, and add your printer.
-2. This integration is in the default HACS store. In HACS, search for **Home Keeper — Bambu Lab**, install it, and restart.
+2. This integration is in the default list of Home Assistant Marketplace. Go to **Settings → Marketplace** and search for **Home Keeper — Bambu Lab**, or [open it in Marketplace](https://my.home-assistant.io/redirect/hacs_repository/?owner=prestomation&repository=ha-home-keeper-bambu-lab&category=integration). Install it and restart.
 3. Settings → Devices & Services → **Add Integration** → *Home Keeper — Bambu Lab*.
+
+With Home Assistant before 2026.11, use HACS: the same link opens it there.
 
 ### Options
 
